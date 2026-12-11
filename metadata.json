@@ -1,0 +1,6 @@
+{
+  "name": "SYNAPSE",
+  "description": "Single-file interactive web prototype for SYNAPSE, a coding-only competitive game arena with a 3D geodesic core, live JavaScript sandbox, and stealth focus automation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
